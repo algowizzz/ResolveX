@@ -106,3 +106,4 @@ Minimal React UI in `frontend/` supports:
 - assignment (admin)
 - status updates (admin/developer)
 - comments on bugs
+# Project notes
