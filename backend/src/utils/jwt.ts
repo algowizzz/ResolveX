@@ -11,3 +11,4 @@ export const signToken = (payload: AuthPayload): string =>
 
 export const verifyToken = (token: string): AuthPayload =>
   jwt.verify(token, env.jwtSecret as Secret) as AuthPayload;
+// auth improvement
