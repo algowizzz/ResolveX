@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BugFlow</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['DM Sans', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
+            colors: {
+              surface: '#0f1117',
+              panel: '#181a24',
+              card: '#1e2130',
+              border: '#2a2d3e',
+              accent: '#6c5ce7',
+              accentHover: '#7c6ef7',
+              textPrimary: '#e8e9ed',
+              textSecondary: '#8b8fa3'
+            }
+          }
+        }
+      };
+    </script>
+  </head>
+  <body class="h-full bg-surface font-sans text-textPrimary">
+    <div id="root" class="h-full w-full overflow-auto"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
